@@ -110,21 +110,6 @@ The CAD models are primarily developed using **SOLIDWORKS**.
 
 Where applicable, exported CAD formats may also be provided for compatibility and manufacturing purposes.
 
----
-
-## 📸 Gallery
-
-### KING — CAD
-
-<!-- Add a render of the complete rover here -->
-
-### Rocker-Bogie Assembly
-
-<!-- Add suspension render here -->
-
-### Mechanical Components
-
-<!-- Add component renders here -->
 
 ---
 
