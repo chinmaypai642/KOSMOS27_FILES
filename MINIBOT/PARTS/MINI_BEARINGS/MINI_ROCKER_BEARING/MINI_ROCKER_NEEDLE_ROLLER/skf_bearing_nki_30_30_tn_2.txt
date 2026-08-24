@@ -1,0 +1,11 @@
+﻿"Symbol";"Value";"Unit";
+"TraceParts.PartNumber";"10-21022017-094114";"";
+"REFERENCE";"NKI 30/30 TN";"";
+"TraceParts.PartVersion";"1.3.1";"";
+"TraceParts.InstanceId";"10-21022017-094114CJDQ31XLTUX3ZGHZ8WP6MQ4TX";"";
+"TraceParts.PartTitle";"Needle roller bearings with machined rings, with an inner ring, single row, with flanges";"";
+"SUPPLIER";"SKF";"";
+"DESIGN";"Needle roller bearings with machined rings, with an inner ring, single row, with flanges, Bore Ø 30 mm, Outside Ø 45 mm";"";
+"TRACEPARTS";"TRACEPARTS";"";
+"TraceParts.PartLanguage";"en";"";
+"MASS";"0.165";"kg";
